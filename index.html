@@ -27,7 +27,7 @@ ol.toc{font:15px/1.7 system-ui,sans-serif;padding-left:22px}
 <body>
 <main>
 <h1>Política de privacidad</h1>
-<p class="meta">Aplicaciones móviles para Android publicadas en Google Play por Hugo Rodríguez Pardo<br>Versión 1.2 · Fecha de entrada en vigor: 16 de diciembre de 2026</p>
+<p class="meta">Aplicaciones móviles para Android publicadas en Google Play por Hugo Rodríguez Pardo<br>Versión 1.3 · Fecha de entrada en vigor: 17 de diciembre de 2026</p>
 
 <ol class="toc">
 <li><a href="#responsable">Responsable del tratamiento</a></li>
@@ -49,7 +49,7 @@ ol.toc{font:15px/1.7 system-ui,sans-serif;padding-left:22px}
 <p>Correo electrónico de contacto para cualquier cuestión relativa a la privacidad: <a href="mailto:hugorpardo@gmail.com">hugorpardo@gmail.com</a>.</p>
 
 <h2 id="ambito">2. Ámbito de aplicación</h2>
-<p>La presente política se aplica a las siguientes aplicaciones (en adelante, «las Aplicaciones»): Apuntador, Almanaque galego, Ruta y taller, Cuaderno de pesca, Mis pastillas, Test de dron, Calculadora REBT, Cuenta ovejas, Chispas y PitDash. Las particularidades de cada una se recogen en el <a href="#anexo">Anexo</a>.</p>
+<p>La presente política se aplica a las siguientes aplicaciones (en adelante, «las Aplicaciones»): Apuntador, Almanaque galego, Ruta y taller, Cuaderno de pesca, Mis pastillas, Test de dron, Calculadora REBT, Cuenta ovejas, Chispas, PitDash, Atril, SolarCalc, ElectroPocket y Cielo. Las particularidades de cada una se recogen en el <a href="#anexo">Anexo</a>.</p>
 <p>La presente política se rige por el Reglamento (UE) 2016/679 (Reglamento General de Protección de Datos, «RGPD») y la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales.</p>
 
 <h2 id="principios">3. Principios generales</h2>
@@ -66,7 +66,10 @@ ol.toc{font:15px/1.7 system-ui,sans-serif;padding-left:22px}
 <p>Los datos que el usuario introduce (partidas, capturas, rutas, vehículos, medicamentos, resultados, preferencias) se guardan localmente con la única finalidad de prestar la funcionalidad solicitada. No son objeto de tratamiento por parte del Responsable, al no salir del dispositivo.</p>
 <h3>4.2. Ubicación</h3>
 <p>Determinadas Aplicaciones acceden a la ubicación del dispositivo, previa concesión del permiso correspondiente, exclusivamente para la funcionalidad descrita en el Anexo. Los datos de ubicación se procesan y almacenan en el propio dispositivo y no se transmiten al Responsable ni a terceros, salvo que el usuario decida compartirlos expresamente (por ejemplo, exportando una ruta), con la excepción siguiente.</p>
-<p>Para mostrar la previsión meteorológica, Almanaque galego y Cuaderno de pesca envían al Instituto Meteorológico de Noruega (MET Norway) la ubicación redondeada a dos decimales (precisión aproximada de un kilómetro), sin ningún identificador del usuario ni del dispositivo. La base jurídica es la prestación del servicio solicitado por el usuario (artículo 6.1.b del RGPD). La previsión se guarda en el dispositivo durante 30 minutos. El cálculo de las mareas se realiza íntegramente en el dispositivo y no envía datos.</p>
+<p>Para mostrar la previsión meteorológica, Almanaque galego, Cuaderno de pesca y Cielo envían al Instituto Meteorológico de Noruega (MET Norway) la ubicación redondeada a dos decimales (precisión aproximada de un kilómetro), sin ningún identificador del usuario ni del dispositivo. La base jurídica es la prestación del servicio solicitado por el usuario (artículo 6.1.b del RGPD). La previsión se guarda en el dispositivo durante 30 minutos. El cálculo de las mareas se realiza íntegramente en el dispositivo y no envía datos.</p>
+<h3>4.2 bis. Micrófono y cámara</h3>
+<p>Atril utiliza el micrófono, previa concesión del permiso, únicamente mientras el usuario afina o consulta el espectro. El sonido se analiza en tiempo real en el propio dispositivo: no se graba, no se almacena y no se transmite. Cielo puede utilizar la cámara, solo si el usuario activa esa opción en el planetario, para mostrar la imagen en directo detrás del mapa del cielo; la imagen no se graba, no se almacena y no se transmite.</p>
+<p>SolarCalc envía al servicio PVGIS del Centro Común de Investigación de la Comisión Europea la ubicación del proyecto redondeada a tres decimales (unos 100 m), junto con la orientación, la inclinación y las pérdidas de la instalación, para obtener la producción fotovoltaica estimada, sin ningún identificador del usuario ni del dispositivo. La base jurídica es la prestación del servicio solicitado por el usuario (artículo 6.1.b del RGPD).</p>
 <h3>4.3. Datos de salud</h3>
 <p>La aplicación Mis pastillas permite registrar medicamentos, dosis, horarios y tomas, que constituyen datos relativos a la salud. Estos datos se almacenan exclusivamente en el dispositivo del usuario, no se transmiten a ningún servidor, no se comparten con terceros y no se utilizan con fines publicitarios. La aplicación muestra un banner publicitario, pero ni los anuncios ni su personalización se basan en estos datos, a los que el proveedor de publicidad no tiene acceso.</p>
 <h3>4.4. Publicidad</h3>
@@ -80,6 +83,7 @@ ol.toc{font:15px/1.7 system-ui,sans-serif;padding-left:22px}
 <tr><th>Servicio</th><th>Proveedor</th><th>Datos que puede tratar</th><th>Finalidad</th></tr>
 <tr><td>Google AdMob y Google User Messaging Platform</td><td>Google Ireland Limited</td><td>Identificador de publicidad del dispositivo; dirección IP y ubicación aproximada derivada de ella; información técnica del dispositivo; interacción con los anuncios; datos de diagnóstico</td><td>Mostrar y medir anuncios, prevenir el fraude y gestionar el consentimiento</td></tr>
 <tr><td>Previsión meteorológica (api.met.no)</td><td>Norwegian Meteorological Institute (MET Norway)</td><td>Ubicación redondeada a unos 1 km y dirección IP de la conexión</td><td>Obtener la previsión del tiempo para el lugar indicado</td></tr>
+<tr><td>PVGIS (re.jrc.ec.europa.eu)</td><td>Comisión Europea, Centro Común de Investigación (JRC)</td><td>Ubicación del proyecto redondeada a unos 100 m, orientación e inclinación, y dirección IP de la conexión</td><td>Calcular la producción fotovoltaica estimada (SolarCalc)</td></tr>
 <tr><td>Facturación de Google Play</td><td>Google</td><td>Los datos que el usuario facilita a Google para la compra, que el Responsable no recibe; la Aplicación solo recibe el estado de la compra</td><td>Procesar y verificar la compra para quitar los anuncios</td></tr>
 <tr><td>Datos abiertos de precios de carburantes</td><td>Ministerio para la Transición Ecológica y el Reto Demográfico</td><td>Ninguno. La aplicación descarga un listado público; la ubicación del usuario no se envía</td><td>Mostrar precios de estaciones de servicio cercanas (Ruta y taller)</td></tr>
 </table></div>
@@ -117,6 +121,10 @@ ol.toc{font:15px/1.7 system-ui,sans-serif;padding-left:22px}
 <tr id="rebt"><td>Calculadora REBT</td><td>Sí</td><td>Ninguno especial</td><td>Cálculos realizados en el dispositivo; se conservan los últimos valores introducidos.</td></tr>
 <tr id="ovejas"><td>Cuenta ovejas</td><td>Sí (anuncios a pantalla completa y anuncio voluntario con recompensa)</td><td>Ninguno especial</td><td>Récord y preferencia de sonido, almacenados en el dispositivo.</td></tr>
 <tr id="chispas"><td>Chispas</td><td>Sí (banner apto para menores, sin personalizar)</td><td>Ninguno</td><td>Retos superados, almacenados en el dispositivo.</td></tr>
+<tr id="atril"><td>Atril</td><td>Sí</td><td>Micrófono (solo mientras se afina o se usa el espectro)</td><td>Afinador, metrónomo, tonos y registro de práctica. El sonido se analiza en el dispositivo y no se graba ni se envía. Tempos y sesiones de práctica almacenados en el dispositivo.</td></tr>
+<tr id="solarcalc"><td>SolarCalc</td><td>Sí</td><td>Ubicación aproximada (opcional; también se puede elegir una ciudad)</td><td>Estimación de instalaciones fotovoltaicas. Envía a PVGIS (Comisión Europea) la ubicación redondeada del proyecto, orientación e inclinación para calcular la producción. Proyectos almacenados en el dispositivo.</td></tr>
+<tr id="electropocket"><td>ElectroPocket</td><td>Sí</td><td>Ninguno especial</td><td>Calculadoras de electrónica; se conservan en el dispositivo los últimos valores y las favoritas.</td></tr>
+<tr id="cielo"><td>Cielo</td><td>Sí</td><td>Ubicación aproximada (opcional; también se puede elegir una ciudad); cámara (solo si el usuario la activa en el planetario); sensores de orientación</td><td>Posiciones de astros calculadas en el dispositivo. Para la puntuación de la noche se envía a MET Norway la ubicación redondeada (unos 1 km). La imagen de la cámara no se graba ni se envía.</td></tr>
 <tr id="pitdash"><td>PitDash</td><td>Sí (banner)</td><td>Acceso a la red local</td><td>Recepción de la telemetría que la consola emite en la red wifi del usuario; los datos no salen de dicha red. Aplicación no oficial, sin vinculación con Sony Interactive Entertainment ni con Polyphony Digital.</td></tr>
 </table></div>
 </main>
